@@ -1,0 +1,63 @@
+2026-04-29 19:40:09,246 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有1条消息。
+2026-04-29 19:40:09,247 - agent - DEBUG - middleware.py:45 -  [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-29 19:40:11,599 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：fill_context_for_report
+2026-04-29 19:40:11,599 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-04-29 19:40:11,600 - agent - INFO - middleware.py:25 -  [tool monitor]工具fill_context_for_report调用成功
+2026-04-29 19:40:11,893 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有3条消息。
+2026-04-29 19:40:11,894 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-29 19:40:14,374 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_user_id
+2026-04-29 19:40:14,376 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-04-29 19:40:14,377 - agent - INFO - middleware.py:25 -  [tool monitor]工具get_user_id调用成功
+2026-04-29 19:40:14,432 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有5条消息。
+2026-04-29 19:40:14,433 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 1005
+2026-04-29 19:40:15,400 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_current_month
+2026-04-29 19:40:15,400 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-04-29 19:40:15,400 - agent - INFO - middleware.py:25 -  [tool monitor]工具get_current_month调用成功
+2026-04-29 19:40:15,488 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有7条消息。
+2026-04-29 19:40:15,489 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 2025-01
+2026-04-29 19:40:17,307 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：fetch_external_data
+2026-04-29 19:40:17,308 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-01'}
+2026-04-29 19:40:17,309 - agent - INFO - middleware.py:25 -  [tool monitor]工具fetch_external_data调用成功
+2026-04-29 19:40:18,398 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有9条消息。
+2026-04-29 19:40:18,399 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | {"特征": "120㎡ | 老人 | 防滑砖", "效率": "手动操作占比:95%\\n定时清扫未使用", "耗材": "电池衰减:25%\\n水箱未激活", "对比": "急需语音控制功能"}
+2026-04-29 19:40:19,669 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：rag_summarize
+2026-04-29 19:40:19,669 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'query': '老人使用扫地机器人建议'}
+2026-04-29 19:40:23,633 - agent - INFO - middleware.py:25 -  [tool monitor]工具rag_summarize调用成功
+2026-04-29 19:40:25,390 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有11条消息。
+2026-04-29 19:40:25,391 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 老人使用扫地机器人建议：选择操作简便、续航满足户型面积（小户型≥80㎡选续航≥一定分钟数）、具备智能断点续扫功能的机型；优先考虑大尘盒（≥一定容量）、HEPA滤网、防缠绕胶刷（尤其有宠物或长发情况）；定期清理尘盒、滚刷，每周清洗滤网和拖布并保持干燥，每月检查传感器与充电触点，每3-6个月更换滤网等耗材，以延长使用寿命。
+2026-04-29 19:40:26,868 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：rag_summarize
+2026-04-29 19:40:26,869 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'query': '防滑砖地面清洁建议'}
+2026-04-29 19:40:29,531 - agent - INFO - middleware.py:25 -  [tool monitor]工具rag_summarize调用成功
+2026-04-29 19:40:30,541 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有13条消息。
+2026-04-29 19:40:30,542 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 防滑砖地面清洁建议：拖布湿度应调至中档，清扫后可开启风干模式以避免水渍残留；日常污渍用常规湿拖即可，顽固污渍（如油渍）可先局部使用清洁剂处理再湿拖；选用超细纤维拖布以增强吸水去污能力。
+2026-04-29 19:45:46,533 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有1条消息。
+2026-04-29 19:45:46,534 - agent - DEBUG - middleware.py:45 -  [log_before_model]HumanMessage | 你是干什么的
+2026-04-29 19:46:07,151 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有1条消息。
+2026-04-29 19:46:07,152 - agent - DEBUG - middleware.py:45 -  [log_before_model]HumanMessage | 你有什么工具可以用
+2026-04-29 19:51:27,217 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有1条消息。
+2026-04-29 19:51:27,218 - agent - DEBUG - middleware.py:45 -  [log_before_model]HumanMessage | 在我所在的位置天气下机器人该如何保养
+2026-04-29 19:51:29,589 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_user_location
+2026-04-29 19:51:29,590 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-04-29 19:51:29,939 - agent - WARNING - agent_tools.py:133 -  [get_user_location]高德返回失败 info=INVALID_USER_KEY infocode=10001 ip=219.218.131.22
+2026-04-29 19:51:29,940 - agent - INFO - middleware.py:25 -  [tool monitor]工具get_user_location调用成功
+2026-04-29 19:51:29,995 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有3条消息。
+2026-04-29 19:51:29,995 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 未知城市
+2026-04-29 19:52:08,044 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有1条消息。
+2026-04-29 19:52:08,044 - agent - DEBUG - middleware.py:45 -  [log_before_model]HumanMessage | 在我所在的位置深圳天气下机器人该如何保养
+2026-04-29 19:52:11,308 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_weather
+2026-04-29 19:52:11,308 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'city': '深圳'}
+2026-04-29 19:52:11,404 - agent - ERROR - agent_tools.py:121 -  [get_weather]天气查询失败 city=深圳 err=城市解析失败: INVALID_USER_KEY
+2026-04-29 19:52:11,404 - agent - INFO - middleware.py:25 -  [tool monitor]工具get_weather调用成功
+2026-04-29 19:52:11,590 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有3条消息。
+2026-04-29 19:52:11,590 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 城市深圳天气查询失败，请稍后重试
+2026-04-29 19:52:14,035 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_user_location
+2026-04-29 19:52:14,037 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-04-29 19:52:14,786 - agent - WARNING - agent_tools.py:133 -  [get_user_location]高德返回失败 info=INVALID_USER_KEY infocode=10001 ip=221.215.44.38
+2026-04-29 19:52:14,787 - agent - INFO - middleware.py:25 -  [tool monitor]工具get_user_location调用成功
+2026-04-29 19:52:14,842 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有5条消息。
+2026-04-29 19:52:14,842 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 未知城市
+2026-04-29 19:52:19,670 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：rag_summarize
+2026-04-29 19:52:19,671 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'query': '高湿度环境 扫地机器人 保养'}
+2026-04-29 19:52:24,934 - agent - INFO - middleware.py:25 -  [tool monitor]工具rag_summarize调用成功
+2026-04-29 19:52:26,464 - agent - INFO - middleware.py:43 -  [log_before_model]即将调用模型，带有7条消息。
+2026-04-29 19:52:26,465 - agent - DEBUG - middleware.py:45 -  [log_before_model]ToolMessage | 在高湿度环境中使用扫地机器人，需特别注意以下保养措施：每次使用后彻底清理尘盒、滤网并完全晾干；清洗拖布并擦干水箱及密封圈，确保无积水残留；定期检查滚刷和边刷，清理缠绕物并及时更换磨损部件；长期处于高湿环境可能加速部件老化，建议按年度进行固件升级、全面检测及必要时更换电池等配件。

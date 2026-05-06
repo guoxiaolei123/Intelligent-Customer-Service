@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+dist/
+build/
+```<websource>source_group_web_7</websource>

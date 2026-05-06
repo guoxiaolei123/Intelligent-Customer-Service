@@ -1,0 +1,126 @@
+2026-04-29 15:37:25,675 - agent - INFO - vector_store.py:107 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫地机器人100问.pdf 内容加载成功
+2026-04-29 15:37:25,683 - agent - ERROR - vector_store.py:110 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫地机器人100问2.txt加载失败：Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 88, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 64, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫地机器人100问2.txt
+2026-04-29 15:37:25,697 - agent - ERROR - vector_store.py:110 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫拖一体机器人100问.txt加载失败：Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 88, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 64, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\扫拖一体机器人100问.txt
+2026-04-29 15:37:25,702 - agent - ERROR - vector_store.py:110 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\故障排除.txt加载失败：Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 88, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 64, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\故障排除.txt
+2026-04-29 15:37:25,706 - agent - ERROR - vector_store.py:110 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\维护保养.txt加载失败：Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 88, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 64, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\维护保养.txt
+2026-04-29 15:37:25,710 - agent - ERROR - vector_store.py:110 -  [加载知识库]D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\选购指南.txt加载失败：Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 88, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\rag\vector_store.py", line 64, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(file_path).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\software\Anaconda\envs\rag\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\workplace\pythonProject\ai\RAG\P5_Agent项目案例\data\选购指南.txt
